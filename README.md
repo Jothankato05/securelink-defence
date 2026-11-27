@@ -1,4 +1,4 @@
-# Securelink Defence International Limited — website
+# Securelink Defence International Limited - website
 
 > **Live:** [securelinkdefence.primersgroup.ng](https://securelinkdefence.primersgroup.ng) · A [Primers Group](https://primersgroup.ng) product
 
